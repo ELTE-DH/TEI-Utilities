@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+  <style>
+
+    html {
+      font-family: Lato;
+      margin-left: 20em;
+      margin-right: 20em;
+      font-size: 1.2em;
+      border: 2px solid green;
+    }
+
+    note {
+      display: none;
+    }
+
+    div.meta {
+      display: block;margin-left: 50pt;
+      font-weight: bold;
+      color: green;
+    }
+
+    p.header{
+      font-weight: bold;
+    }
+
+    p.speaker{
+      color: green;
+      font-weight: bold;
+    }
+
+    p.stage{
+      color: forestgreen;
+      font-style: italic;
+    }
+
+    span.stage{
+      color: darkslategray;
+      font-style: italic;
+    }
+
+    div.who{
+      padding: 2px;}
+
+    h3.act{
+      font-weight: bold;
+      text-align: center;
+    }
+
+  </style>
+</head>
+  <h1>{{ teifile.title(sep='<br>') }}</h1>
+
+  {{ teifile.html_body()|safe }}
+
+</html>

@@ -1,0 +1,9 @@
+# See genre_handling.py for full list of attributes.
+metadata:
+  - title: title
+    attribute: title
+    annotate: True  # If annotate is included and True, metadata will be included in body of vertical Sketch Engine XML.
+  - title: date_published
+    attribute: date_published
+  - title: author
+    attribute: author

@@ -1,0 +1,25 @@
+# See genre_handling.py for full list of attributes.
+metadata:
+  - title: sch_url
+    attribute: url
+  - title: sch_name
+    attribute: main_title
+    annotate: True  # If annotate is included and True, metadata will be included in body of vertical Sketch Engine XML.
+  - title: sch_alternateName
+    attribute: sub_title
+    annotate: True  # If annotate is included and True, metadata will be included in body of vertical Sketch Engine XML.
+  - title: sch_datePublished
+    attribute: date_published
+  - title: sch_dateModified
+    attribute: date_published
+  - title: sch_author
+    attribute: author
+  - title: sch_source
+    attribute: source
+  - title: sch_articleSection
+    attribute: section
+  - title: sch_keywords
+    attribute: keywords
+year_month:  # Optional temporal metadata simplification to just year and month string. Only for vertical Sketch Engine XML.
+  attribute: date_published  # Attribute to use as date to be converted
+  format: "%Y-%m-%dT%H:%M:%S" # Datetime format for parsing date string e.g.: 2018-08-10T08:54:35

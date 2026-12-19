@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xml:id="HU00011" xml:lang="hu" xmlns="http://www.tei-c.org/ns/1.0" xmlns:ns1="http://distantreading.net/eltec/ns">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title>Derű és ború</title> <!-- ALAP -->
+				<author>
+					<persName>
+						<surname>Vachott</surname>  <!-- ALAP -->
+						<forename>Sándorné</forename>  <!-- ALAP -->
+					</persName>
+					<date from="1828" to="1896">1828-1896</date>  <!-- ALAP -->
+					<idno type="VIAF">6242151353538652720008</idno>  <!-- ALAP - van ahol vagy wikidata -->
+				</author>
+				<respStmt>  <!-- ALAP -->
+					<resp>ELTeC conversion</resp>
+					<name>
+						Palkó Gábor
+						<ref target="https://viaf.org/viaf/65989506"/>
+					</name>
+					<name>Fellegi Zsófia</name>
+					<name>Vétek Bence</name>
+					<name>Bajzát Tímea Borbála</name>
+				</respStmt>
+			</titleStmt>
+			<extent>  <!-- ALAP -->
+				<measure unit="words">65112</measure>
+				<measure unit="pages">493</measure>
+				<measure unit="vols">2</measure>
+			</extent>
+			<publicationStmt> <!-- ALAP -->
+				<p>Published as part of ELTeC and ELTE Novel Corpus</p>
+			</publicationStmt>
+			<sourceDesc>
+				<bibl type="digitalSource">  <!-- NEM ALAP -->
+					<title>Derű és ború</title>
+					<date>2000-01-15</date>
+					<publisher>The Google Books Digital Content Store</publisher>
+					<ref target="https://books.google.hu/"/>
+					<respStmt>
+						<resp>Original Electronic Edition</resp>
+						<name>Osztrák Nemzeti Könyvtár</name>
+					</respStmt>
+					<bibl type="printSource">  <!-- ALAP -->
+						<title>Derű és ború</title>
+						<author>Vachott Sándorné</author>
+						<publisher>Müller Gyula Bizománya</publisher>
+						<pubPlace>Pest</pubPlace>
+						<date>1854</date>
+						<ref target="https://books.google.hu/books?printsec=frontcover&amp;dq=der%C5%B1+%C3%A9s+bor%C3%BA+vahot&amp; id=LiNpAAAAcAAJ&amp; hl=hu&amp; output=text"/>
+					</bibl>
+					<bibl type="firstEdition">  <!-- ALAP -->
+						<title>Derű és ború</title>
+						<author>Vachott Sándorné</author>
+						<date>1854</date>
+					</bibl>
+				</bibl>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc n="eltec-0">  <!-- ALAP -->
+			<p/>
+		</encodingDesc>
+		<profileDesc>  <!-- ALAP -->
+			<langUsage>
+				<language ident="hu">Hungarian</language>
+			</langUsage>
+		</profileDesc>
+		<xenoData>  <!-- ALAP -->
+			<ns1:eltec>
+				<ns1:authorGender key="F"/>
+				<ns1:size key="medium"/>
+				<ns1:canonicity key="low"/>
+				<ns1:timeSlot key="T1"/>
+			</ns1:eltec>
+		</xenoData>
+		<revisionDesc>  <!-- NEM ALAP -->
+			<change when="2020-10-29"/>
+		</revisionDesc>
+	</teiHeader>
+	<text>
+		<body>
+			<div type="chapter">
+				<head> BEVEZETÉS.</head>
+				<p>így esdett Medóra, midőn Tihamér szülői előtt térdre ereszkedék A szülők, habár
+               eleinte titkon elégületlenek voltak is egyetlen fiuk választásával, megbocsáták, sőt
+               természetesnek találták szerelmét, midőn a hölgyet jobban megismerek. öt év alatt két
+               gyermekkel ajándékozá öt meg imádott neje: Aladár- és Hajöával. És boldog volt a
+               család, mint még soha nem. Az öreg úr vidorabb lön, mihelyt unokáival játszadozhaték,
+               s tisztes neje Medórában édes leányát leié fel.</p>
+				<p>Tihamér fénynyel környezé hitvesét, mit gazdagsága által oly könnyen eszközölhetett ,
+               és Medóra szeretö-hiven felelt meg, anyai, női s leányi kötelességeinek, annyira,
+               hogy ő leve a család kedvencze.</p>
+				<p>Ah! de a szép boldogság nem tarthata soká. Házasságuk hatodik évében, Tihamért nehéz
+               lázroham köté ágyhoz, s nap elég volt, hogy az ifjú, nemes élet ellobogjon. Midőn
+               Tihamér holtteste két napi virasztás után sírboltba tétetett, arczczal a koporsóra
+               borulva lelték Medóra holt tetemét. A szegény szerető szív, élete boldogsága után,
+               megszakadt.</p>
+				<p>,Még ez is!‘ szólt búskomolyan az öreg Zombor, midőn menye holttetemét fiáéval egy
+               koporsóba rendelé tétetni. ,Még ez is tehát! Bizony, bizony, kit a jó ég rósz
+               kedvében meglátogat, eröslelkünek kell lennie, hogy bánatában össze ne roskadjon! S
+               először életében köny után köny pergett ősz szakálára, mialatt vigasztalhatlan neje
+               keresztbe font karok- s lehajtott fővel, lépdelt le s fel a teremben..</p>
+			</div>
+			<div type="chapter">
+				<head>I.</head>
+				<p>1840-ik évben, az ősz végszakában tíz órát üte Feketevölgy kis templomórája.</p>
+				<p>Feketevölgy regényes, két halom közt fekvő falucska vala, s nagy erdőség s hegyektől
+               környezteték. Falu végén a legszebb s emeltebb helyen állott az ószerű kis templom,
+               mely harangja csengő szavával koronként imára inté a falu népét. A templom közelében
+               takaros, fehérre meszelt házacska állott, melynek ablakai előtt vén vad gesztenye-
+               hársfa sor díszelgett. A tágas udvar két géme felülemelkedék a házon, mintha
+               kiváncsiság nyújtotta volna hosszúra vékony nyakát, hogy a jövő-menőket elébb
+               láthassa, mint a ház legszemesebb szolgája. A közép tért elfoglaló lakház egyik
+               oldalkeritését a jó karban tartott istálló, másikat a cselédház képezé, s a ház
+               tomácza a csinos kis kertre nyílott, melyben kellem haszonnal kedvesen vala
+               párosítva.</p>
+				<p>A házacska birtokosa mintegy tizenkét év előtt hozta Feketevölgyre ifjú szép nejét, s
+               azóta a ház a legboldogabb családi élet temploma volt; ah de néhány nap előtt halálos
+               betegség szegődék hozzája, félni lehete a boldogság elvesztésétől.</p>
+				<p>Künn süvölt, bömböl a szél, a villámok czikáznak, s az eső oly süru, nagy oseppekben
+               zuhog alá, miként felhőszakadástói tarthat, ki egyéb baj hián, az idővel törődik. De
+               a kis fehér ház lakói nem hallak a vihart, nem hallak mint zokog a szél, mint
+               keringéli üvöltve a vidéket, nem hallak azt, saját siralmaiktól, — ők nem hallák
+               midőn a házat minden sarkaiban megrázá a vihar, nem haliák azt, a szeretett beteg
+               sóhajtásaitól.</p>
+				<p>A! házacska egyik szögletszobájában, fehér, dagadó párnákon feküdt a haldokló nő. Az
+               ellenzőtől árnyékban tartott halovány lámpafény, túlvilági színben tünteté fel az
+               áléit nő nemes, szép vonásait. Ott feküdt, fáradt fejét pihenésre hajtva, mint ágáról
+               tört virág, mely hervadásában sem veszti el kellemét. Dús, sötét hajának egy része
+               leomlott a csipke fejkötŐcske alól, s a csipkékkel szegélyzett hálóköntös} mely
+               gyöngéd tagjait födé , alig vala fehérebb halovány arczánál. Homályosuló szemei
+               szeretettel függöttek kedvesei arczán, s ha a lankadt pillák koronként álomra
+               zárultak, szelíd mosolyt külde az álom a kedves ajakra, mely övéi számára vigasztaló
+               jel gyanánt tűnt fel.</p>
+				<p>Az ágy előtt tíz éves lányka térdelt. Hullámzó éj fürtéi mintegy fájdalomtól
+               lankadtan omlák végig gyöngéd alakját, — kis kezével elfödé arczát, hogy ne nézhesse
+               folytonosan a szerető anya feloszló vonásait, mert ha sokáig nézné, meg kellene
+               gyermeki hu szivének repednie. S ha erejét megfeszítve, toppal egy pillantást
+               merészel vetni a kedves elhaló arozra, teljes hatalmát gyakorolja fölötte a fájdalom,
+               s hogy görcsös zokogását elfojthassa, anyja vánkosaira borúi, úgy sirja ki mély
+               bánatát. A gyötrelem élő hű képe gyanánt, keresztbefont karokkal, s az ágyra merően
+               szegzett szemekkel álla a férj , beesett szemei , s dúlt vonásai hiven tükrözők lelki
+               állapotát. Mint vizbenhaló, ki utolsó reményét gyönge fűszállhoz köti, úgy a
+               szerenosétlen férj is, feledve, hogy némely bajokban a halál kikerülhetlen minden
+               reményét az orvos által rendelt szerekbe helyezé s nehogy a beadással egy perczozel
+               is késsék, koronként nyugtalan pillantást vete a ketyegő falórára, mely a
+               fájdalomdúlta házban, az egyedüli mozgó jószág, mi érzéketlen-pontosán , rendes
+               kerékvá-gásában működik.</p>
+			</div>
+		</body>
+	</text>
+</TEI>

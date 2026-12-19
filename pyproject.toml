@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "teiutils"
+version = "0.1.0"
+description = "Library to extract data and text from TEI-XML documents."
+authors = ["Your Name <you@example.com>"]
+packages = [{include = "teiutils", from="src"}]
+
+
+[tool.poetry.dependencies]
+python = "^3.11"
+requests = "^2.28.1"
+lxml = "^4.9.1"
+beautifulsoup4 = "^4.11.1"
+spacy = "^3.4.4"
+yamale = "^4.0.4"
+jinja2 = "^3.1.2"
+quntoken = "^3.1.8"
+
+[tool.poetry.dev-dependencies]
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

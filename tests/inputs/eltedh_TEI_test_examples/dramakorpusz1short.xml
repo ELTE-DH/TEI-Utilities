@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?> <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">Szép magyar komédia</title>
+				<title type="sub">Thyrsisnek Angelicával, Sylvanusnak Galateával való szerelmekrül</title>
+				<author>
+					<persName>
+						<surname>Balassi</surname>
+						<forename>Bálint</forename>
+					</persName>
+					<idno type="wikidata">Q379599</idno>
+				</author>
+			</titleStmt>
+			<editionStmt>
+				<edition>digital edition</edition>
+				<respStmt>
+					<resp>project director</resp>
+					<persName>
+						<surname>Palkó</surname>
+						<forename>Gábor</forename>
+					</persName>
+				</respStmt>
+				<respStmt>
+					<resp>TEI-specification</resp>
+					<persName>
+						<surname>Fellegi</surname>
+						<forename>Zsófia</forename>
+					</persName>
+				</respStmt>
+				<respStmt>
+					<resp>XML-control</resp>
+					<persName>
+						<surname>Bajzát</surname>
+						<forename>Tímea</forename>
+					</persName>
+				</respStmt>
+				<respStmt>
+					<resp>project coordinator</resp>
+					<persName>
+						<surname>Szemes</surname>
+						<forename>Botond</forename>
+					</persName>
+				</respStmt>
+				<respStmt>
+					<resp>NLP expert</resp>
+					<persName>
+						<surname>Horváth</surname>
+						<forename>Péter</forename>
+					</persName>
+				</respStmt>
+				<respStmt>
+					<resp>XML-editor</resp>
+					<persName>
+						<surname>Pantyelejev</surname>
+						<forename>Natali Andrea</forename>
+					</persName>
+				</respStmt>
+				<respStmt>
+					<resp>creator</resp>
+					<orgName>Digitális Bölcsészet Tanszék <ref type="url">https://elte-dh.hu/</ref>
+					</orgName>
+				</respStmt>
+			</editionStmt>
+			<publicationStmt>
+				<publisher>
+					<orgName>Digitális Bölcsészet Tanszék<ref type="url">https://elte-dh.hu/</ref>
+					</orgName>
+				</publisher>
+				<pubPlace>Budapest<ref type="url">"http://www.geonames.org/3054643</ref>
+				</pubPlace>
+				<date>2021</date>
+				<availability>
+					<p>CC BY-SA 4.0<ref type="url">https://creativecommons.org/licenses/by-sa/4.0/</ref>
+					</p>
+				</availability>
+			</publicationStmt>
+			<sourceDesc>
+				<bibl type="digitalSource">
+					<title type="main">Szép magyar komédia</title>
+					<title type="sub"/>
+					<publisher>Magyar Elektronikus Könyvtárért Egyesület</publisher>
+					<ref target="https://mek.oszk.hu/00600/00610/"/>
+					<date>2003-03-21</date>
+					<respStmt>
+						<resp>Original Electronic Edition</resp>
+						<persName>
+							<surname>Pétery</surname>
+							<forename>Kristóf</forename>
+						</persName>
+						<persName>
+							<surname>Kiss</surname>
+							<forename>András</forename>
+						</persName>
+						<persName>
+							<surname>Ollé</surname>
+							<forename>Krisztián</forename>
+						</persName>
+					</respStmt>
+				</bibl>
+				<bibl type="originalSource">
+					<title type="main">Szép magyar komédia</title>
+					<title type="sub"/>
+					<author>
+						<persName>
+							<surname>Gyarmati Balassi</surname>
+							<forename>Bálint</forename>
+						</persName>
+						<idno type="wikidata">Q379599</idno>
+					</author>
+					<date>1990</date>
+					<pubPlace>Budapest</pubPlace>
+					<publisher>Szépirodalmi Könyvkiadó</publisher>
+					<idno>ISBN 963 15 4129 0</idno>
+				</bibl>
+				<bibl type="firstEdition">
+					<author>
+						<persName>
+							<surname>Gyarmati Balassi</surname>
+							<forename>Bálint</forename>
+						</persName>
+						<idno type="wikidata">Q379599</idno>
+					</author>
+					<title type="main">Szép magyar komédia</title>
+					<date type="print" when="1656">1656</date>
+					<date type="premiere">unknown</date>
+					<date type="written" when="1589">1589</date>
+					<publisher>unknown</publisher>
+					<pubPlace>unknown</pubPlace>
+				</bibl>
+			</sourceDesc>
+		</fileDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="hu"/>
+			</langUsage>
+			<particDesc>
+				<listPerson>
+					<person sex="MALE" xml:id="prologus">
+						<persName>PROLOGUS</persName>
+					</person>
+					<person sex="MALE" xml:id="credulus">
+						<persName>CREDULUS</persName>
+					</person>
+					<person sex="FEMALE" xml:id="julia">
+						<persName>JULIA</persName>
+					</person>
+					<person sex="MALE" xml:id="licida">
+						<persName>LICIDA</persName>
+					</person>
+					<person sex="FEMALE" xml:id="briseida">
+						<persName>BRISEIDA</persName>
+					</person>
+					<person sex="MALE" xml:id="sylvanus">
+						<persName>SYLVANUS</persName>
+					</person>
+					<person sex="FEMALE" xml:id="galatea">
+						<persName>GALATEA</persName>
+					</person>
+					<person sex="MALE" xml:id="dienes">
+						<persName>DIENES</persName>
+					</person>
+					<person sex="FEMALE" xml:id="echo">
+						<persName>ECHO</persName>
+					</person>
+				</listPerson>
+			</particDesc>
+		</profileDesc>
+	</teiHeader>
+	<text>
+		<front>
+			<castList>
+				<head type="title">EZ KOMÉDIÁBAN SZÓLÓ BESZÉLŐ SZEMÉLYEKNEK NEVEK</head>
+				<castItem>
+					<role>
+						<roleName>PROLOGUS</roleName>férfi, az komédiaszerző szólója</role>
+				</castItem>
+				<castItem>
+					<role>
+						<roleName>CREDULUS</roleName>, kinek igazán Thyrsis volna neve, férfiú</role>
+				</castItem>
+				<castItem>
+					<role>
+						<roleName>JULIA</roleName>, Credulusnak szeretője, kinek igazán Angelica neve,
+            asszony</role>
+				</castItem>
+				<castItem>
+					<role>
+						<roleName>LICIDA</roleName>, Credulusnak barátja, férfi</role>
+				</castItem>
+				<castItem>
+					<role>
+						<roleName>BRISEIDA</roleName>, Juliának jó barátja, Credulusnak Juliánál szolgálója,
+            asszony</role>
+				</castItem>
+				<castItem>
+					<role>
+						<roleName>SYLVANUS</roleName>, Credulusnak hitves atyjafia, férfi</role>
+				</castItem>
+				<castItem>
+					<role>
+						<roleName>GALATEA</roleName>, Sylvanusnak szeretője, asszony</role>
+				</castItem>
+				<castItem>
+					<role>
+						<roleName>DIENES</roleName>, Sylvanusnak juhásza, parasztember</role>
+				</castItem>
+				<castItem>
+					<role>
+						<roleName>ECHO</roleName>, tündérasszony</role>
+				</castItem>
+			</castList>
+		</front>
+		<body>
+			<div type="act">
+				<head type="title">ELSŐ SZÍN</head>
+				<div type="scene">
+					<head type="title">ACTUS I. SCENA I.</head>
+					<p>
+						<stage>Credulus szól őmagában az Hajnalnak.</stage>
+					</p>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Ó, én veszett fejem! Medgyek immár, ha még piros hajnal is öregbéti, gerjeszti az én
+              keseredett szívemben felgyúlt buzgó nagy szerelmemnek tüzét, midőn reggel az embereket
+              dologra s az barmokat munkára s egyébféle állatokat is s nyájakot az legelő helyekre
+              széllyel fekövő helyekből felserkent s felindít! Ó, szép Hajnal, néked szólok, mert te
+              vagy oka az én fájdalmimnak! Ímé, csak alig setétülnek vala tegnap az odúk, hogy ismét
+              az te világosító piros fényedet kívánom vala látni! De nem tudok mit tenni, mert magam
+              sem tudom, mit kívánjak: az napot avagy étszakát, azmint az szerelem az én búmot
+              öregbéti s enyhéti. Mert éjjel (azmikor már nem látom az én kegyetlen
+              tündérasszonyomnak fene ábrázatját), igaz, hogy nem alhatom akkor, csak
+              nyughatatlankodom, de mindennyi nyughatatlanságomban is ugyan bízom azért, hogy holdá
+              kélve megláthatom az ő áldott személyinek dicsőséges fényét, sőt remélem is, hogy
+              talám immár megelégedvén az én könnyhullatásimmal, kegyesen is fordítja boldogító
+              szemeit reám. Ez ilyen bizodalmomban lévén penig éjjel; azonban reggel, midőn te ismét
+              elérkezel, az csillagokot lassan-lassan elemésztvén, hogy az eget az setétségnek
+              homályából megtisztítod, alig várom, hogy lássam az szép, de igen vad Juliát, az én
+              szívembéli eleven tűznek kegyetlen gyútóját. De látván akkor is, csak szokása szerint
+              néki hozzám kedvetlen voltát s haraggal reám fordult szemeit, nem tudok mit tenni,
+              hanem csak széllyel bujdosom, sírván s fohászkodván, merthogy nyilván látja, hogy noha
+              eléggé epedek s kesergek érette, de mindenképpen megcsalatkozom nappal abban, azmit
+              éjjel felőle remélek. Nincs azért immár semmi reménségem, kivel csak tengethessem s
+              hitegessem is keseredett lelkemet, sőt búm könnyebbségére csak hízelkedni sem tudok
+              immár semminémő gondolattal magamnak, én szegén nyavalyás, mert látom, hogy minden
+              bizodalmom csak héában való, s az én véghetetlen szerelmemnek snincs orvossága,
+              sehonnan, senkitűl semmi jót nem tudok várnom, semmi segítséget. Ó, keserves gonosz
+              szerencse, ó, dicsőült szépség, dühödt kegyetlenség, mely igen nagy szerencsétlen s
+              igen keseredett temiattad az én szarándok árva életem! Ki reméntelen veszélyre jutott
+              igyem! Oda vagyon immár minden örömem, kedvem! Ó, átkozott szerelem, szerelem!</p>
+					</sp>
+				</div>
+				<div type="scene">
+					<head type="title">ACTUS I. SCENA II.</head>
+					<p>
+						<stage>Credulus szól egy barátjával, Licidával.</stage>
+					</p>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Mi dolog, társ, Credule, hogy itten keröl mind az te siralmiddal zengenek széllyel az
+              vadon erdők?</p>
+						<lg>
+							<stage>2</stage>
+							<l>Itt a múzsák magok vezetnek</l>
+							<l>Nektárjaikból részeltetnek.</l>
+							<l>Apolló maga énekelget,</l>
+							<l>Az Echó rá visszafelelget.</l>
+							<l>Ott hallik a</l>
+							<l>Vig muzsika,</l>
+							<l>Ott zengedez,</l>
+							<l>Hol a szagos</l>
+							<l>Bokrok között</l>
+							<l>Aganippe csergedez.</l>
+						</lg>
+						<lg>
+							<stage>3</stage>
+							<l>A hegyek itt mindég zöldellők</l>
+							<l>Ujjitják kellemetes szellők.</l>
+							<l>A legszebb tavasz mindég lakja,</l>
+							<l>Mezeit virágokkal rakja. - -</l>
+						</lg>
+					</sp>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Hagyj békét, Istenért kérlek! Ha Isten az te majorságidat minden égiháborútúl
+              megótalmazta, s fejedet sem látta semmi búval-bánattal, kérlek, ne indíts fel az én
+              régi keserőségemet ne kérdd az én siralmimnak okát, mert azzal csak nyitod az én
+              keserőségemnek régi sebeit!</p>
+					</sp>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Sőt annál inkább mondd meg, társ, mert tudod, hogy enheszik embernek bánatja bízott
+              barátival való beszélgetéstől!</p>
+					</sp>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Ne hidd azt, társ, mert nincs annyi kalász Szent Iván havában, sem Szent Mihály
+              havában annyi szőlőszem, amennyiszer különben tapasztaltam azt én meg énmagamon. De ha
+              ugyan meg akarod érteni az én régi keserves siralmimnak okát, megmondom, azmennyire
+              siralmimtúl s fohászkodásimtúl lehet. Ó, ó, ó, ó, ó!</p>
+					</sp>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Ne sírj! Hadd el immár! Beszéld meg, azmiért ilyen igen keseregsz! Ki tudja, talám én
+              is használhatok, szolgálhatok ez mostani nyavalyádban!</p>
+					</sp>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Ezt értsed előszer, hogy Candia az én hazám, Credulus sem igaz nevem, noha itt az
+              környékben mind ez világ annak hív s tart engemet.</p>
+					</sp>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Hát micsoda szerencsétlenség űzött ki tégedet édes hazádból, s micsoda kegyetlen
+              csillag készerített Credulus nevire tégedet?</p>
+					</sp>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Gyermekkoromban, mikoron volnék tizenharmadfél esztendős, azminémő városban laktam,
+              ottan közel egy kies völgyben egyéb gyermektársaimmal gyakran múlattam
+              gyermekjátékban. Ugyanazon városból abban az völgyben sok leánygyermekek is szoktanak
+              vala egybengyűlni az játék kedveért s múlatságért. Ki koszorút kötett, s ki táncolt, s
+              ki játszott, ki verset éneklett. Egykor azért, midőn egynéhányat külön az többitűl
+              versent énekelni látnék, láték egy szüzet közöttek, ki mind szépséggel s mind
+              gyönyörőséggel, illendő magaviseléssel, ékességgel, kedvességgel az többit naggyal
+              meghaladta volna. Nem tudám, ha természetimből lőn-é vagy az szerelemtűl (mert gyermek
+              szíviben ritkán szokott az szerelem uralkodni), de nem tűrhetém, hanem mindjárt az
+              szép Angelicához menék, s beszélleni kezdék véle s tréfálni: hol szóval s hol
+              egyébképpen. Végezetre versent akarék véle énekelni, ilyen okkal, hogy valamelyikünk
+              jobban énekelne, annak adna az másikunk minden versért egy-egy csókot. Így hol ő
+              csókolt engemet s hol én őtet. Nékem mindegy volt, akár vesztettem s akár nyertem,
+              mert annyi károm volt az nyerésben is, mint az vesztésben.</p>
+					</sp>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Ó, boldog s igen szerencsés ember, ki minden kívánságodban annyi jótételét [vetted]
+              az szerelemnek hozzád!</p>
+					</sp>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Sőt boldogtalan szerencséjőnek mondj inkább, mert kevés ideig tarta az az örvendetes
+              állapat közöttünk, mert az én gonosz szerencsémnek átkozott csillaga az én örvendetes
+              időmnek gyönyörű fényét hamar az nagy búval s véletlen veszéllyel, mint egy sűrő
+              köddel, úgy elteríté! Ó, mely igen közel jár az bánat mindenkor az vigassághoz! De
+              hogy szerencsétlenségemet megértsed, egész esztendeig tartott vala immár az áldott
+              szerelem énközöttem és Angelica között, mely ideig senki nem irigykedett reánk, senki
+              sem igyekezett egymástúl elszakasztani bennünket, hanem végre ugyanazon képtelen
+              szépség, ki engemet rabbá tött vala, más legénnek is eszét veszté. Mely legén, midőn
+              éntőlem Angelicát semmiképpen magához nem hajthatná (mert igen igazán szeretett vala
+              engem Angelica), gyűlölségben es az áruló az Angelicához, jóllehet azt értette, hogy
+              inkább szeretne, mint azelőtt. Irigyelvén azért és szomjúhozván az átkozott az én
+              jómot, kivel örömömben már békével egész esztendőt töltöttem vala, s egy nap, midőn
+              Angelica fáradva s izzadva hazamenne, s egy szép tiszta forrás mellett ülvén innya
+              akarna, addig hazudoza az áruló kerőle, hogy mérges italt áda szegénnek meginnya.</p>
+					</sp>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Ah, nagy kegyetlenség, ó, hitetlen gonosz ember, hogy vehetett ilyen rettenetes
+              vétket lelkére! De mint jára oztán az ital után szegén Angelica?</p>
+					</sp>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Mint mihelt az dolgot meghallám, ottan hazafutamám, s látván, hogy egyedöl verteng
+              ott az földen, s az ég felé felemelvén kegyes szemeit s kezeit, fullodozva kiáltá,
+              azmint lehete, nevemet; mihelt penig inték ottan, szegén reám emelvén kegyes szemeit,
+              azmint lehete, mondá igen lassan, hogy én magam is csak alég érthettem vala, s mond:
+              Én édes nagy jóm, én immár elhadlak, mert az én szörnyű halálomnak oka csak az irigy
+              Montan: ő áda álnoksággal mérget meginnom. Ezt hallván elkeseredém, és, mint
+              reméntelen, eszeveszett ember, nagy búmban az erdőre futék, s bujdosni indulék.</p>
+					</sp>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Látd-é, hogy végre is az szerelemnek csak kín, bú s keserűség gyümölcse!</p>
+					</sp>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Hogy penig az szegén vén atyám híre nélkül való eljöttömet ne alítaná arra, hogy vagy
+              vad szaggatott volna el, vagy menny ütett volna meg, annál inkább ne kesergene szegén
+              vén atyám rajtam, egy atyámfiának mindeneket megjelenték. Azulta penig, miolta
+              Angelica ez világból kimúlt, azolta immár tízszer rekesztette bé erős faggyal az szép
+              forrásokot az erős tél, s az jó nyár is megannyiszor szabadította meg folyásokot, de
+              mindennyi ideig is még csak emberjárta ösvént sem láttam, hanem csak itt bujdostam
+              széllyel az erdőken. Mindennyi nyavalyás életemben is penig, noha már tíz esztendeje,
+              azmint mondám, hogy itt bolgok, nyomorgok, sem az rút havasokon való keserves
+              bujdosás, sem édes hazámtól való messze távozás, sem éhség, sem szomjúság, sem hó, sem
+              hideg, sem eső nem felejteté el vélem az én szerelmes egyetlenegy lelkemet.</p>
+					</sp>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Bizon, ha sem az nyavalyás élet, sem az messze távozás nem olthatá, sőt meg sem
+              lágyíthatá benned az te nagy buzgó szerelmedet, ennyi sok esztendőknek mégis meg
+              kellett volna enyhíteni, mert tudó dolog, hogy az esztendők még az követ, vasat is
+              elfogyatják.</p>
+					</sp>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Ó, azok sem, egy szálnyéra is, sőt egy mákszemnyire sem mosdolhatták ki az Angelica
+              ábrázatját. Ő maga, az Szerelem, önnen két kezivel lelkemnek kellő közepette metszette
+              vala bennem. Így azért immár, midőn az időnek hosszú voltával sem várnám semmi
+              könnyebbségemet, csak azon járok vala, hogy az Angelicához valamennyire hasonló
+              kegyest találhatnék. Egykor azért, sok héában keresésem után, láték egy vízparton egy
+              igen szép asszont, hogy az tudatlan halakot horogra csalogatná, kinek kegyes személye
+              annyira hasonlónak tetszék az szegén Angelicához, hogy ha bizonnyal nem tudtam volna
+              szegénnek az átkozott méreg miatt való szörnyű halálát, százszor meg mertem volna
+              rajta esküdni, hogy ugyanaz az Angelica.</p>
+					</sp>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Énnékem úgy tetszik, hogy az oly szerelmes embernek, ki távol vagyon szerelmesétől,
+              nem kétes, könnyebbségére esik, ha másat lát, szeretőjéhez hasonló képet vagy
+              termetet.</p>
+					</sp>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Ingyen jól meg sem nézhettem az ő szép, világoskodó szemeit, hogy mindjárt érzém
+              szívemnek erejében hatni az szerelemnek titkos lángját.</p>
+					</sp>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Mint jártál oztán véle? Szóltál néki?</p>
+					</sp>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Talám tízszer tátottam fel az számot, hogy megjelentsem néki szerelmemet, és
+              mindenszer valami félelem rettente el. Kiben úgyan elhűltem, csak olyan voltam, mint
+              az néma. Csak egyetlenegy szót nem tudék néki mondani, úgy megtartóztatta bennem is az
+              nyelvemet. Az asszony - látván, hogy csak reá ámodtam vala - nagy szemérmetesen
+              elpirola, s az vesszőt is, azkivel horgász vala, elejtvén, lehajtá fejét, s nagy
+              hallgatva egy sűrő bokorban ballaga, s elrejtezék előttem.</p>
+					</sp>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Ki hamar elment volt!</p>
+					</sp>
+					<sp who="#credulus">
+						<speaker>CREDULUS.</speaker>
+						<p>Aznapságtúl fogva, noha már kétszer hozta elő az jó nyár az ő gyümelcsét, az tél is
+              annyiszor fosztotta meg az füveket az szép virágoktúl, nemhogy ő énrajtam könyörülne,
+              nemhogy siralmim miá esnék, de még inkább keményül ellenem, s kegyetlenkedik rajtam.
+              Ez azért oka, atyámfa, az én bánatimnak és siralmimnak; annak is, hogy onnan ennél
+              tovább nem bujdostam, hanem itt véletek az erdőben maradtam. Bizony, hogy azt hittem,
+              hogy ha szinte az én esedezésem s könyörgésem meg nem lágyinthatná is hozzám az Julia
+              kemén szívét (mert Julia neve az vízparton láttam szép asszonnak), talám Briseida, az
+              ő hív társa, ki egy igen tudós, okos asszonállat, vagy szép szovával, vagy bölcs
+              tudományával megengesztelhetnéje az ő kemén szüvinek győzhetetlen erejét hozzám. De
+              azmint látom, csak héában fáradunk mindketten is abban, mert nem látom, hogy semmi
+              kélne dolgunkban.</p>
+					</sp>
+					<sp who="#licida">
+						<speaker>LICIDA.</speaker>
+						<p>Hadd járjon, társ, ne essél kétségben, s ne is búsulj felettébb az te szép
+              szerelmesednek kemén természetén. Mi lehet keményebb az márvánkőnél, s mi lehet
+              viszont lágyabb az víznél? Mégis, látd-é, hogy ugyan végre is meglikasztja az kemén
+              márvánkövet az lágy víznek gyakorta való csepegése? Bízzál csak az szerelemben s
+              könyörögj néki, reá felelek, úgy megtanít, mint járj érette s minémő mesterséggel vesd
+              meg az hálót utána, hogy ha az egyikben nem is, de az másikban meg kell esni! Oztán ha
+              ugyan semmi egyéb néked nem használhatna is, csak az idő is, lehetetlen, hogy valamel
+              későre meg nem engesztelné hozzád őtet. Hallottam, hogy idővel ebnek foga kopik, déceg
+              lónak is háta túrosodik. Én is penig valamiben használhatok, parancsolj, és örömest
+              szolgálok. Elmégyek, valami nádat szedek az ház héjára, hogy az eső reám ne
+              csepegjen.</p>
+					</sp>
+				</div>
+
+		</body>
+	</text>
+</TEI>

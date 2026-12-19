@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title>
+     Megakad a tekintet a szürke panelhomlokzaton burjánzó oázis-erkélyeken
+    </title>
+    <author>
+     <persName>
+      Végh László
+     </persName>
+    </author>
+    <author>
+     <persName>
+      Neuberger Eszter
+     </persName>
+    </author>
+   </titleStmt>
+   <editionStmt>
+    <edition>
+     ELTE-DH webcrawling
+    </edition>
+    <respStmt>
+     <resp>
+      creator
+     </resp>
+     <orgName>
+      ELTE-DH
+      <ref type="http://elte-dh.hu"/>
+     </orgName>
+    </respStmt>
+    <respStmt>
+     <resp>
+      project director
+     </resp>
+     <persName>
+      <surname>
+       Palkó
+      </surname>
+      <forename>
+       Gábor
+      </forename>
+      <ref>
+       https://orcid.org/0000-0002-4394-8577
+      </ref>
+     </persName>
+    </respStmt>
+    <respStmt>
+     <resp>
+      chief programmer
+     </resp>
+     <persName>
+      <surname>
+       Indig
+      </surname>
+      <forename>
+       Balázs
+      </forename>
+      <ref>
+       https://orcid.org/0000-0001-8090-3661
+      </ref>
+     </persName>
+    </respStmt>
+    <respStmt>
+     <resp>
+      TEI expert
+     </resp>
+     <persName>
+      <surname>
+       Fellegi
+      </surname>
+      <forename>
+       Zsófia
+      </forename>
+      <ref>
+       https://orcid.org/0000-0001-9199-1759
+      </ref>
+     </persName>
+    </respStmt>
+    <respStmt>
+     <resp>
+      programmer
+     </resp>
+     <persName>
+      <surname>
+       Sárközi-Lindner
+      </surname>
+      <forename>
+       Zsófia
+      </forename>
+      <ref>
+       https://orcid.org/0000-0002-2558-0633
+      </ref>
+     </persName>
+    </respStmt>
+   </editionStmt>
+   <publicationStmt>
+    <publisher>
+     <orgName>
+      ELTE-DH
+     </orgName>
+     <ref type="url">
+      http://elte-dh.hu/
+     </ref>
+    </publisher>
+    <pubPlace>
+     Budapest
+     <ref type="url">
+      http://www.geonames.org/3054643
+     </ref>
+    </pubPlace>
+    <date>
+     2020
+    </date>
+    <availability>
+     <p>
+      Metadata: IN COPYRIGHT - NON-COMMERCIAL USE PERMITTED
+      <ref type="url">
+       http://rightsstatements.org/vocab/InC-NC/1.0/
+      </ref>
+     </p>
+     <p>
+      Text: IN COPYRIGHT
+      <ref type="url">
+       http://rightsstatements.org/vocab/InC/1.0/
+      </ref>
+     </p>
+    </availability>
+    <idno type="PID">
+     dd613df6-f930-53ae-81c4-ccf1883e99e4
+    </idno>
+   </publicationStmt>
+   <sourceDesc>
+    <bibl>
+     <title>
+      Megakad a tekintet a szürke panelhomlokzaton burjánzó oázis-erkélyeken
+     </title>
+     <author>
+      <persName>
+       Neuberger Eszter
+      </persName>
+     </author>
+     <author>
+      <persName>
+       Végh László
+      </persName>
+     </author>
+     <publisher>
+      <orgName>
+       Real Reporting Foundation
+      </orgName>
+      <placeName>
+       1377-C Spencer Avenue, Lancaster, PA 17603
+      </placeName>
+      <ref source="https://abcug.hu/impresszum/" type="url">
+       https://doi.org/10.5281/zenodo.3974489
+      </ref>
+      <date when="2020-10-01"/>
+     </publisher>
+     <pubPlace>
+      Budapest
+      <ref type="url">
+       http://www.geonames.org/3054643
+      </ref>
+     </pubPlace>
+     <availability>
+      <p>
+       Copyright © 2017 · Newslanc.com LLC. Minden jog fenntartva.
+      </p>
+      <p>
+       <ref source="https://abcug.hu/impresszum/" type="url">
+        https://doi.org/10.5281/zenodo.3974489
+       </ref>
+       <date when="2020-10-01"/>
+      </p>
+     </availability>
+     <date when="2018-08-10T08:54:35"/>
+    </bibl>
+   </sourceDesc>
+  </fileDesc>
+  <xenoData xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sch="https://schema.org" xmlns:skos="http://www.w3.org/2008/05/skos-xl#">
+   <rdf:RDF>
+    <rdf:Description rdf:about="https://abcug.hu/megakad-a-tekintet-a-szurke-panelhomlokzaton-burjanzo-oazis-erkelyeken/">
+     <sch:type rdf:resource="https://schema.org/NewsArticle"/>
+     <sch:ispartOf rdf:resource="https://abcug.hu/">
+      Abcúg
+     </sch:ispartOf>
+     <sch:inLanguage>
+      hun
+     </sch:inLanguage>
+     <sch:license rdf:resource="http://rightsstatements.org/vocab/InC-EDU/1.0/">
+      In Copyright
+     </sch:license>
+     <sch:url>
+      https://abcug.hu/megakad-a-tekintet-a-szurke-panelhomlokzaton-burjanzo-oazis-erkelyeken/
+     </sch:url>
+     <sch:name>
+      Megakad a tekintet a szürke panelhomlokzaton burjánzó oázis-erkélyeken
+     </sch:name>
+     <sch:datePublished>
+      2018-08-10T08:54:35
+     </sch:datePublished>
+     <sch:author>
+      Végh László
+     </sch:author>
+     <sch:author>
+      Neuberger Eszter
+     </sch:author>
+     <sch:keywords>
+      erkélyek
+     </sch:keywords>
+     <sch:keywords>
+      kertek
+     </sch:keywords>
+     <sch:keywords>
+      lakótelep
+     </sch:keywords>
+     <sch:keywords>
+      Társadalom
+     </sch:keywords>
+     <sch:keywords>
+      város
+     </sch:keywords>
+    </rdf:Description>
+   </rdf:RDF>
+  </xenoData>
+  <xenoData xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sch="https://schema.org">
+   <rdf:RDF>
+    <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.3974489">
+     <sch:type>
+      WARC/1.1
+     </sch:type>
+     <sch:sdDatePublished>
+      2020-01-27T18:58:23/2020-01-27T22:58:20
+     </sch:sdDatePublished>
+     <sch:identifier rdf:about="https://doi.org/10.5281/zenodo.3974489"/>
+     <sch:identifier>
+      [{"checksum": "9e98422362b60eae233f0e569faaee3e", "filename":
+                        "abcug-archive_new.warc.gz", "filesize": 2936627, "id":
+                        "b84379de-7f79-422c-b06f-9babb7e311ec", "links": {"download":
+                        "https://zenodo.org/api/files/8d361780-d716-41b7-9795-03292d78ceee/abcug-archive_new.warc.gz",
+                        "self":
+                        "https://zenodo.org/api/deposit/depositions/3974489/files/b84379de-7f79-422c-b06f-9babb7e311ec"}},
+                        {"checksum": "bbb88779b071590ac08188d3c80742bb", "filename":
+                        "abcug-articles_new.warc.gz", "filesize": 40344565, "id":
+                        "5aa84456-b59d-4d48-804e-694a70e86df7", "links": {"download":
+                        "https://zenodo.org/api/files/8d361780-d716-41b7-9795-03292d78ceee/abcug-articles_new.warc.gz",
+                        "self":
+                        "https://zenodo.org/api/deposit/depositions/3974489/files/5aa84456-b59d-4d48-804e-694a70e86df7"}},
+                        {"checksum": "f044cd977eb9d214dd270ac879e76da0", "filename": "log.log",
+                        "filesize": 24638, "id": "925a1387-226e-449b-bc55-aba9042e71b1", "links":
+                        {"download":
+                        "https://zenodo.org/api/files/8d361780-d716-41b7-9795-03292d78ceee/log.log",
+                        "self":
+                        "https://zenodo.org/api/deposit/depositions/3974489/files/925a1387-226e-449b-bc55-aba9042e71b1"}},
+                        {"checksum": "2e6ca52568a04f9977fc82ecb9bf2bc0", "filename": "logs.tar.gz",
+                        "filesize": 2562, "id": "43b691af-e41e-4961-80fd-3289877eb0f6", "links":
+                        {"download":
+                        "https://zenodo.org/api/files/8d361780-d716-41b7-9795-03292d78ceee/logs.tar.gz",
+                        "self":
+                        "https://zenodo.org/api/deposit/depositions/3974489/files/43b691af-e41e-4961-80fd-3289877eb0f6"}},
+                        {"checksum": "0ca66bb77ce5179dc6b25ccd754a0c69", "filename": "script.sh",
+                        "filesize": 384, "id": "b385442f-e525-43d8-9b8e-2a14e25d67f0", "links":
+                        {"download":
+                        "https://zenodo.org/api/files/8d361780-d716-41b7-9795-03292d78ceee/script.sh",
+                        "self":
+                        "https://zenodo.org/api/deposit/depositions/3974489/files/b385442f-e525-43d8-9b8e-2a14e25d67f0"}}]
+     </sch:identifier>
+     <sch:identifier>
+      urn:uuid:930b53b8-ef8e-4406-be4d-37ad64e9a549
+     </sch:identifier>
+    </rdf:Description>
+   </rdf:RDF>
+  </xenoData>
+  <xenoData xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sch="https://schema.org">
+   <rdf:RDF>
+    <rdf:Description rdf:about="dd613df6-f930-53ae-81c4-ccf1883e99e4">
+     <sch:identifier>
+      urn:uuid:3b5d31bc-2cee-40c7-b4b0-72dda42c0364
+     </sch:identifier>
+     <sch:type>
+      TEI
+     </sch:type>
+     <sch:sdDatePublished>
+      2021-09-27T11:08:26.338834
+     </sch:sdDatePublished>
+     <sch:lastReviewed>
+      2020-01-27T19:02:02.868058
+     </sch:lastReviewed>
+     <sch:contributor rdf:resource="https://orcid.org/0000-0002-4394-8577">
+      Palkó Gábor
+     </sch:contributor>
+     <sch:contributor rdf:resource="https://orcid.org/0000-0001-8090-3661">
+      Indig Balázs
+     </sch:contributor>
+     <sch:contributor rdf:resource="https://orcid.org/0000-0001-9199-1759">
+      Fellegi Zsófia
+     </sch:contributor>
+     <sch:contributor rdf:resource="https://orcid.org/0000-0002-2558-0633">
+      Sárközi-Lindner Zsófia
+     </sch:contributor>
+     <sch:license rdf:resource="http://rightsstatements.org/vocab/InC/1.0/"/>
+    </rdf:Description>
+   </rdf:RDF>
+  </xenoData>
+  <revisionDesc>
+   <change source="dd613df6-f930-53ae-81c4-ccf1883e99e4" when="2021-09-27T11:08:26.338834">
+    TEI file created
+   </change>
+  </revisionDesc>
+ </teiHeader>
+ <text>
+  <body>
+   <head type="title">
+    Megakad a tekintet a szürke panelhomlokzaton burjánzó oázis-erkélyeken
+   </head>
+   <p>
+    <hi rend="bold">
+     A lakótelepek a mellettük elhaladó autókból szürke betondzsungeleknek látszanak, de a 4-10 emeletes háztömbök között sétálgatva oázis-szerű erkélyek szakítják meg a monoton szürkeséget, és dobják fel az építésük óta felújítást alig látott homlokzatokat. Ha pedig eggyel beljebb merészkedünk, és az erkélyek tulajdonosaihoz is becsengetünk, nyugdíjas asszonyok nyitnak ajtót, akik akár napi 2-3 órát is bíbelődnek növényeik ápolásával. Van, aki nem csak saját erkélyét ülteti be mindenfélével, hanem az egész telepi lakosságot megajándékozza egy szép kerttel a háztömbje lábánál. Az Abcúg képriportja.
+    </hi>
+   </p>
+   <floatingText type="gallery">
+    <body>
+     <p>
+      <figure facs="https://farm1.staticflickr.com/936/43223937954_fc3323968c_h.jpg" rend="media_content">
+       <p>
+        Fotók: Végh László
+       </p>
+      </figure>
+     </p>
+     <p>
+      <figure facs="https://farm2.staticflickr.com/1836/30074210618_128467b025_h.jpg" rend="media_content">
+      </figure>
+     </p>
+    </body>
+   </floatingText>
+   <p>
+    Teri néni 44 éve, a háztömbök felépülése óta lakik a tatabányai Mártírok útja lakótelepen, és bár saját erkély is tartozik hatodik emeleti lakásához, fő műve a háztömböt körbefogó több méter széles és több mint tíz méter hosszú kertsáv, amit a most 79 éves asszony 13 éve, férje halála óta alakított ki és gondoz. A locsolása ilyen száraz melegben mindennapos feladat, de minden évszakban van vele munka: napi 2-3 órára jön ki a ráfordított idő Teri néni szerint. Igaz, műtéten átesett térdével most már nem mindig van erre ereje, szomszédai segítségét pedig röstelli kérni: “ha nekik épp lenne idejük segíteni, nekem meg épp a lábam miatt pont nem menne a kerti munka, az nem működik” –  magyarázta. Erkélyén maga neveli a tavasszal-nyáron kiültetett virágpalántákat. Teri néni, aki nyugdíjazása előtt maga is gyerekekkel dolgozott: óvodai dadus volt, azt mondta: a lakótelepi gyerekeket szerencsére megtanították a szüleik, hogy ne tapossák-járkálják össze a virágos- és gyógynövényes-kertet, olyanra viszont már volt példa, hogy kiöntött nokedlit, vagy a cserjék ágán fennakadt tejfölös dobozt talált az ágyásban.
+   </p>
+   <floatingText type="gallery">
+    <body>
+     <p>
+      <figure facs="https://farm1.staticflickr.com/855/30074177508_e987876ea9_h.jpg" rend="media_content">
+       <p>
+        Fotók: Végh László
+       </p>
+      </figure>
+     </p>
+     <p>
+      <figure facs="https://farm1.staticflickr.com/848/43223894874_7736c42ffb_h.jpg" rend="media_content">
+      </figure>
+     </p>
+    </body>
+   </floatingText>
+   <p>
+    “Tavaly ilyenkor sokkal szebb volt, akkor kellett volna látniuk. Most sokat voltam távol itthonról, nem volt annyi időm rá, mint szerettem volna” – magyarázta Marika, aki Tatabánya egy másik lakótelepén, a hetvenes években épült Gál István lakótelepen él, igaz, még csak három éve. A nyugdíjas hölgy Budapestről költözött vidékre, mert csendesebb, lassabb, nyugodtabb életet szeretett volna, de elfogadható áron önálló házat nem, csak társasházi lakást tud bérelni. A ház, amiben lakik, csak négy emeletes, szerinte sokkal emberközelibb, mint a tízemeletes panelházak, és valahogy a környezete is zöldebb, mint utóbbiaké. Igaz, szerinte a közösségiség innen is hiányzik, ami a közös terekhez való hozzáállásból is látszik. “Amikor a szomszéd házban egy lakó kitalálta, hogy kintre, az épület elé is ültet virágokat, mindenki meg volt győződve róla, hogy napokon belül ellopják őket onnan. Hát, még mindig itt vannak” – példálózott.
+   </p>
+   <floatingText type="gallery">
+    <body>
+     <p>
+      <figure facs="https://farm1.staticflickr.com/938/43223917094_0c206e9a96_h.jpg" rend="media_content">
+       <p>
+        Fotók: Végh László
+       </p>
+      </figure>
+     </p>
+     <p>
+      <figure facs="https://farm1.staticflickr.com/849/30074191368_f0f28a5d8d_h.jpg" rend="media_content">
+      </figure>
+     </p>
+    </body>
+   </floatingText>
+   <p>
+    A hatvanas éveiben járó Piroska egy a paneloknál régebben épült, négyemeletes munkás bérháztömbben lakik, szintén a tatabányai Gál István telepen, ahová már több mint harminc éve költözött férjével, gyerekükkel és férje akkor 72 éves édesanyjával. Ő, az azóta már elhunyt idős hölgy kezdte el kialakítani azt a mára már széltében szinte az egész házat zöldítő kertet, amin a mi szemünk is megakadt. Ha a szomszéd gyerekek berúgták a labdájukat, ami letört egy virágot, a néni volt, hogy sírni kezdett, annyira szerette a virágokat. Piroska sincs máshogy ezzel: ott jártunkkor szomszédasszonyával csodálták a tegnapról mára kinyílt óriási hibiszkusz-virágokat. Az előkertben paprika, az erkélyen paradicsom terem, amit, mert gyerekei és unokái távol élnek, a szomszédokkal oszt meg Piroska. Palántát és virágföldet venni is ők viszik. “Mindig mondja, hogy most már elfáradt, jövőre nem csinálja tovább, de soha nem hisszük el neki” – mondta nevetve egy épp arra járó fiatal szomszéd.
+   </p>
+   <floatingText type="gallery">
+    <body>
+     <p>
+      <figure facs="https://farm2.staticflickr.com/1778/43943877101_14e57bf22b_h.jpg" rend="media_content">
+       <p>
+        Fotók: Végh László
+       </p>
+      </figure>
+     </p>
+     <p>
+      <figure facs="https://farm2.staticflickr.com/1798/30074993418_d263d558aa_h.jpg" rend="media_content">
+      </figure>
+     </p>
+    </body>
+   </floatingText>
+   <p>
+    “Amikor még volt időnk, itt ittuk a reggeli kávénkat a férjemmel” – mutatott az erkélyén álló kerti ülőbútor-szettre Eszter, a nyugalmazott tatabányai jogász, aki a városban született, nőtt fel, és tervei szerint marad is. A hetvenes években épült négyemeletes társasházban alapított családot, két gyereke közül lánya is Tatabányán maradt. Amiért most nincs ideje az erkélyen ücsörögni, az éppen kétéves unokája, aki hetente többször időzik nagyszüleinél – teljes figyelmet igényel. “Előtte több időm volt az erkéllyel is foglalkozni” – mondta nevetve Eszter, aki ezért most igénytelenebb, de sokáig virágzó növényeket tart a virágosládákban. A pistike nevű növény a kedvence. Eszter 1992-ig az azóta már bezárt tatabányai szénbányánál dolgozott jogászként, amikor viszont látszott, hogy a bánya hamarosan bezár, még időben sikerült váltania: az önkormányzathoz nyergelt át, onnan is ment nyugdíjba.
+   </p>
+   <floatingText type="gallery">
+    <body>
+     <p>
+      <figure facs="https://farm1.staticflickr.com/849/42135170190_bdcc1cdbc4_h.jpg" rend="media_content">
+       <p>
+        Fotók: Végh László
+       </p>
+      </figure>
+     </p>
+     <p>
+      <figure facs="https://farm1.staticflickr.com/937/30075005878_94c74e230f_h.jpg" rend="media_content">
+      </figure>
+     </p>
+    </body>
+   </floatingText>
+   <p>
+    Amikor a riportunkban szereplő szép erkélyeket a háztömbök között kiválasztottuk, még nem tudtuk, kik a gazdáik – az, hogy végül szinte mindegyik riportalanyunk idősebb nő lett, kizárólag a véletlen műve. A minta nem reprezentatív, de kis kutatásunk alapján úgy tűnik, a legszebb lakótelepi erkélyeket-kerteket nyugdíjas asszonyok alakítják. Az egyetlen kivételt a képen látható, szintén tatabányai, Mártírok útjai, második emeleti  erkély jelentette, amit a fotónkon éppen ülő Ilona mellett párja, Sándor is éppolyan gonddal szépítget, mint partnere. Ilona ragaszkodott is hozzá, hogy Sándor rajta legyen a képen. A férfi keze munkáját nem csak a szépen kicsempézett falak és padló dicséri, a növények kiválasztásában, gondozásában is részt vállal. A pár bedőlt devizahitelük miatt kényszerült nyolc éve családi házból – a festői fekvésű Naszályról – a lakótelepre költözni, ahol igyekeznek minél zöldebb és természetközelibb életteret kialakítani maguknak. Ebben nagy szerepe van az erkélynek. “Ha szemmagasságnál nem nézünk följebb, már nem is látszik, hogy egy lakótelepen vagyunk” – mondta Ilona, majd előbb az erkély előtt magasodó fákra, aztán pedig az alattuk a földszinten elterülő virágoskertre mutatott. Ez az első képről már ismerős lehet, ugyanis Teri néni kertje, aki a pár fölött négy emelettel lakik.
+   </p>
+   <floatingText type="gallery">
+    <body>
+     <p>
+      <figure facs="https://farm2.staticflickr.com/1817/43224635254_115736efd6_h.jpg" rend="media_content">
+       <p>
+        Fotók: Végh László
+       </p>
+      </figure>
+     </p>
+     <p>
+      <figure facs="https://farm2.staticflickr.com/1797/43895444552_d83349ba0c_h.jpg" rend="media_content">
+      </figure>
+     </p>
+    </body>
+   </floatingText>
+   <p>
+    A tatabányai parkosított lakótelepeknél egy fokkal nehezebb dolga van annak, aki Budapest VIII. kerülete közepén gondozza a kis kertjét. Jóval több növénye rohadt ki a kutyapisi miatt, és jóval több virágja tűnt el kiültetés után néhány nappal a nyolcvanéves Marikának, mint a Tatabányán megismert Teri néninek. A nyugdíjazása előtt a siófoki származású Marika is óvodai dajkaként dolgozott. Már akkor is a Baros utca és a Práter utca között elterülő lakótelepen élt, de a képen látható kertet – úgy emlékszik – 7-8 éve alakította ki. Marikának a negyedik emeleten élő lánya segít a kert gondozásában, és bár az idős asszony sokat zsörtölődik a kert miatt – például azon, hogy a homokos talajon, hiába trágyázta már többször, alig marad meg valami – azért idényről idényre ültet bele valami újat.  “Olyan izgága vagyok, hogy mindig kell valami, amivel foglalatoskodhatok” – válaszolta a “Miért?” kérdésre a tényleg rendkívül energikus asszony.
+   </p>
+   <floatingText type="gallery">
+    <body>
+     <p>
+      <figure facs="https://farm2.staticflickr.com/1834/29005975097_2ffe9aa121_h.jpg" rend="media_content">
+       <p>
+        Fotók: Végh László
+       </p>
+      </figure>
+     </p>
+     <p>
+      <figure facs="https://farm2.staticflickr.com/1831/42135036480_6524a2540a_h.jpg" rend="media_content">
+      </figure>
+     </p>
+    </body>
+   </floatingText>
+   <p>
+    Marikával egy házban lakik Zsuzsanna, aki egyben a ház gondnoka is, most már 13 éve. Földszinti irodájának ajtaja mellett egy kerítéssel lekerített kertsáv terül el, benne kannavirág, mályva és még sokféle növény, az ágyást pedig két magas cédrusfa árnyékolja. Ezek – magyarázta Zsuzsanna – egyidősek a házzal, 43 évesek. Az asszony és Marika az a két lakó, aki az tízemeletes épület lakóközösségéből egyedül foglalkozik a saját erkélyén kívül a ház előtti terület zöldítésével is, mint Zsuzsanna mondja, egyszerűen azért, mert a kerti foglalatoskodás örömet okoz nekik, és mert szeretnek gyönyörködni az eredményben.
+   </p>
+   <p>
+    Tatabányán és Budapest VIII. kerületében, a Józsefvárosban is van valamiféle próbálkozás a városvezetés részéről, hogy a lakókat saját környezetük szépítésére ösztönözzék. Tatabányán jutalom, Józsefvárosban jelentkezni kell rá, de mindkét városban lehetőség van arra, hogy a lakók növényeket válasszanak és vihessenek haza ingyen egy helyi kertészetből. Az is vívmány, hogy Terinek vagy Marikának nem a lakásukból kell hordaniuk a vizet a kert locsolásához, hanem egy földszinti csapról használhatják a vizet a város vagy a lakók közös költségén.
+   </p>
+  </body>
+ </text>
+</TEI>

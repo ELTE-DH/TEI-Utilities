@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ teifile.title(sep='-') }}</title>
+  <style>
+
+    html {
+      font-family: Lato;
+      margin: 4em;
+      font-size: 1.4em;
+      border: 2px solid green;
+    }
+    div[data-href] {
+      border: 15px black;
+    }
+
+    note {
+      display: none;
+    }
+    div.meta {
+      display: block;margin-left: 50pt;
+      font-weight: bold;
+      color: green;
+      }
+
+    div.lead{
+      background-color: LightGray;
+      margin-left: 10px;
+      margin-right: 10px;
+      padding: 15px;
+    }
+
+    div.feed{
+      border: 2px solid blue;
+      border-radius: 5px;
+      margin-left: 400px;
+      margin-right: 400px;
+      padding: 15px;
+    }
+
+    div.social_media_content{
+      background-color: DodgerBlue;
+      margin-left: 10px;
+      margin-right: 10px;
+      padding: 15px;
+      color: white;
+    }
+
+    div.frame{
+      border: 15px black;
+      background-color: LightBlue;
+      padding: 15px;
+      margin: 80px;
+    }
+
+    em {
+      background-color: LightGray;
+    }
+
+  </style>
+
+  {% for key, value in teifile.xenodata(xenodata_block='source').items() %}
+    <meta itemprop="{{key}}" content="{{value}}">
+  {% endfor %}
+
+</head>
+  <h1>{{ teifile.title(sep='<br>') }}</h1>
+
+  <div class="meta">
+    <p>Megjelenés időpontja: {{ teifile.date_published() }}</p>
+    <p>Utolsó változtatás időpontja: {{ teifile.date_modified() }}</p>
+    <p>Szerző(k): {{ teifile.author(sep=', ') }}</p>
+    <p>Portál: {{ teifile.ispartof() }}</p>
+    <p>Forrás: {{ teifile.source() }}</p>
+    <p>URL: {{ teifile.url() }}</p>
+    <p>Kulcsszavak: {{ teifile.keywords(sep=', ') }}</p>
+    {% if teifile.pages() != 'NO_DATA' %}
+      <p>Cikk további URL címei:</p>
+      {% for page in teifile.pages() %}
+        <p>{{ page }}</p>
+      {% endfor %}
+    {% endif %}
+  </div>
+
+  {{ teifile.html_body()|safe }}
+
+<script>
+  // Insert note to explain unavailable resource links.
+  const text = 'The resource found under this link is not part of the archive/A linken található ' +
+        'erőforrás nem része az archívumnak. ';
+  const embeddedContentButtons = document.querySelectorAll(".embedded-content-button a");
+  embeddedContentButtons.forEach((contentButton) => {
+    contentButton.insertAdjacentHTML( 'beforeBegin', text );
+  });
+</script>
+</html>

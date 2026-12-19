@@ -1,0 +1,7 @@
+excluded_tags:
+  - name: figure
+    attrs:
+      - attr_name: rend
+        attr_value: media_content
+      - attr_name: test1
+        attr_value: test2

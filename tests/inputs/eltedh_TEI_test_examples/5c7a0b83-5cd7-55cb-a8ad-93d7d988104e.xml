@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title> Százezer rendőrt is bevethetnek, a nyomor maradni fog </title>
+    <author>
+     <persName> Albert Ákos </persName>
+    </author>
+   </titleStmt>
+   <editionStmt>
+    <edition> ELTE-DH webcrawling </edition>
+    <respStmt>
+     <resp> creator </resp>
+     <orgName> ELTE-DH <ref type="http://elte-dh.hu"/>
+     </orgName>
+    </respStmt>
+    <respStmt>
+     <resp> project director </resp>
+     <persName>
+      <surname> Palkó </surname>
+      <forename> Gábor </forename>
+      <ref> https://orcid.org/0000-0002-4394-8577 </ref>
+     </persName>
+    </respStmt>
+    <respStmt>
+     <resp> chief programmer </resp>
+     <persName>
+      <surname> Indig </surname>
+      <forename> Balázs </forename>
+      <ref> https://orcid.org/0000-0001-8090-3661 </ref>
+     </persName>
+    </respStmt>
+    <respStmt>
+     <resp> TEI expert </resp>
+     <persName>
+      <surname> Fellegi </surname>
+      <forename> Zsófia </forename>
+      <ref> https://orcid.org/0000-0001-9199-1759 </ref>
+     </persName>
+    </respStmt>
+    <respStmt>
+     <resp> programmer </resp>
+     <persName>
+      <surname> Sárközi-Lindner </surname>
+      <forename> Zsófia </forename>
+      <ref> https://orcid.org/0000-0002-2558-0633 </ref>
+     </persName>
+    </respStmt>
+   </editionStmt>
+   <publicationStmt>
+    <publisher>
+     <orgName> ELTE-DH </orgName>
+     <ref type="url"> http://elte-dh.hu/ </ref>
+    </publisher>
+    <pubPlace> Budapest <ref type="url"> http://www.geonames.org/3054643 </ref>
+    </pubPlace>
+    <date> 2020 </date>
+    <availability>
+     <p> Metadata: IN COPYRIGHT - NON-COMMERCIAL USE PERMITTED <ref type="url">
+       http://rightsstatements.org/vocab/InC-NC/1.0/ </ref>
+     </p>
+     <p> Text: IN COPYRIGHT <ref type="url"> http://rightsstatements.org/vocab/InC/1.0/ </ref>
+     </p>
+    </availability>
+    <idno type="PID"> 5c7a0b83-5cd7-55cb-a8ad-93d7d988104e </idno>
+   </publicationStmt>
+   <sourceDesc>
+    <bibl>
+     <title> Százezer rendőrt is bevethetnek, a nyomor maradni fog </title>
+     <author>
+      <persName> Albert Ákos </persName>
+     </author>
+     <publisher>
+      <orgName> Real Reporting Foundation </orgName>
+      <placeName> 1377-C Spencer Avenue, Lancaster, PA 17603 </placeName>
+      <ref source="https://abcug.hu/impresszum/" type="url"> https://doi.org/10.5281/zenodo.3974489 </ref>
+      <date when="2020-10-01"/>
+     </publisher>
+     <pubPlace> Budapest <ref type="url"> http://www.geonames.org/3054643 </ref>
+     </pubPlace>
+     <availability>
+      <p> Copyright © 2017 · Newslanc.com LLC. Minden jog fenntartva. </p>
+      <p>
+       <ref source="https://abcug.hu/impresszum/" type="url"> https://doi.org/10.5281/zenodo.3974489 </ref>
+       <date when="2020-10-01"/>
+      </p>
+     </availability>
+     <date when="2017-09-18T09:45:22"/>
+    </bibl>
+   </sourceDesc>
+  </fileDesc>
+  <xenoData xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sch="https://schema.org"
+   xmlns:skos="http://www.w3.org/2008/05/skos-xl#">
+   <rdf:RDF>
+    <rdf:Description rdf:about="https://abcug.hu/szazezer-rendort-bevethetnek-nyomor-maradni-fog/">
+     <sch:type rdf:resource="https://schema.org/NewsArticle"/>
+     <sch:ispartOf rdf:resource="https://abcug.hu/"> Abcúg </sch:ispartOf>
+     <sch:inLanguage> hun </sch:inLanguage>
+     <sch:license rdf:resource="http://rightsstatements.org/vocab/InC-EDU/1.0/"> In Copyright </sch:license>
+     <sch:url> https://abcug.hu/szazezer-rendort-bevethetnek-nyomor-maradni-fog/ </sch:url>
+     <sch:name> Százezer rendőrt is bevethetnek, a nyomor maradni fog </sch:name>
+     <sch:datePublished> 2017-09-18T09:45:22 </sch:datePublished>
+     <sch:author> Albert Ákos </sch:author>
+     <sch:keywords> drog </sch:keywords>
+     <sch:keywords> Hős utca </sch:keywords>
+     <sch:keywords> igazoltatás </sch:keywords>
+     <sch:keywords> rendőrség </sch:keywords>
+    </rdf:Description>
+   </rdf:RDF>
+  </xenoData>
+  <xenoData xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sch="https://schema.org">
+   <rdf:RDF>
+    <rdf:Description rdf:about="https://doi.org/10.5281/zenodo.3974489">
+     <sch:type> WARC/1.1 </sch:type>
+     <sch:sdDatePublished> 2020-01-27T18:58:23/2020-01-27T22:58:20 </sch:sdDatePublished>
+     <sch:identifier rdf:about="https://doi.org/10.5281/zenodo.3974489"/>
+     <sch:identifier> [{"checksum": "9e98422362b60eae233f0e569faaee3e", "filename":
+      "abcug-archive_new.warc.gz", "filesize": 2936627, "id":
+      "b84379de-7f79-422c-b06f-9babb7e311ec", "links": {"download":
+      "https://zenodo.org/api/files/8d361780-d716-41b7-9795-03292d78ceee/abcug-archive_new.warc.gz",
+      "self":
+      "https://zenodo.org/api/deposit/depositions/3974489/files/b84379de-7f79-422c-b06f-9babb7e311ec"}},
+      {"checksum": "bbb88779b071590ac08188d3c80742bb", "filename": "abcug-articles_new.warc.gz",
+      "filesize": 40344565, "id": "5aa84456-b59d-4d48-804e-694a70e86df7", "links": {"download":
+      "https://zenodo.org/api/files/8d361780-d716-41b7-9795-03292d78ceee/abcug-articles_new.warc.gz",
+      "self":
+      "https://zenodo.org/api/deposit/depositions/3974489/files/5aa84456-b59d-4d48-804e-694a70e86df7"}},
+      {"checksum": "f044cd977eb9d214dd270ac879e76da0", "filename": "log.log", "filesize": 24638,
+      "id": "925a1387-226e-449b-bc55-aba9042e71b1", "links": {"download":
+      "https://zenodo.org/api/files/8d361780-d716-41b7-9795-03292d78ceee/log.log", "self":
+      "https://zenodo.org/api/deposit/depositions/3974489/files/925a1387-226e-449b-bc55-aba9042e71b1"}},
+      {"checksum": "2e6ca52568a04f9977fc82ecb9bf2bc0", "filename": "logs.tar.gz", "filesize": 2562,
+      "id": "43b691af-e41e-4961-80fd-3289877eb0f6", "links": {"download":
+      "https://zenodo.org/api/files/8d361780-d716-41b7-9795-03292d78ceee/logs.tar.gz", "self":
+      "https://zenodo.org/api/deposit/depositions/3974489/files/43b691af-e41e-4961-80fd-3289877eb0f6"}},
+      {"checksum": "0ca66bb77ce5179dc6b25ccd754a0c69", "filename": "script.sh", "filesize": 384,
+      "id": "b385442f-e525-43d8-9b8e-2a14e25d67f0", "links": {"download":
+      "https://zenodo.org/api/files/8d361780-d716-41b7-9795-03292d78ceee/script.sh", "self":
+      "https://zenodo.org/api/deposit/depositions/3974489/files/b385442f-e525-43d8-9b8e-2a14e25d67f0"}}] </sch:identifier>
+     <sch:identifier> urn:uuid:930b53b8-ef8e-4406-be4d-37ad64e9a549 </sch:identifier>
+    </rdf:Description>
+   </rdf:RDF>
+  </xenoData>
+  <xenoData xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sch="https://schema.org">
+   <rdf:RDF>
+    <rdf:Description rdf:about="5c7a0b83-5cd7-55cb-a8ad-93d7d988104e">
+     <sch:identifier> urn:uuid:bb9113e1-7d1a-4cdf-8439-4e72e8f203ca </sch:identifier>
+     <sch:type> TEI </sch:type>
+     <sch:sdDatePublished> 2021-04-21T14:08:35.481141 </sch:sdDatePublished>
+     <sch:lastReviewed> 2020-01-27T19:04:25.178806Z </sch:lastReviewed>
+     <sch:contributor rdf:resource="https://orcid.org/0000-0002-4394-8577"> Palkó Gábor </sch:contributor>
+     <sch:contributor rdf:resource="https://orcid.org/0000-0001-8090-3661"> Indig Balázs </sch:contributor>
+     <sch:contributor rdf:resource="https://orcid.org/0000-0001-9199-1759"> Fellegi Zsófia </sch:contributor>
+     <sch:contributor rdf:resource="https://orcid.org/0000-0002-2558-0633"> Sárközi-Lindner Zsófia </sch:contributor>
+     <sch:license rdf:resource="http://rightsstatements.org/vocab/InC/1.0/"/>
+    </rdf:Description>
+   </rdf:RDF>
+  </xenoData>
+  <revisionDesc>
+   <change source="5c7a0b83-5cd7-55cb-a8ad-93d7d988104e" when="2021-04-21T14:08:35.481141"> TEI file
+    created </change>
+  </revisionDesc>
+ </teiHeader>
+ <text>
+  <body>
+   <head type="title"> Százezer rendőrt is bevethetnek, a nyomor maradni fog </head>
+   <floatingText type="lead">
+    <body>
+     <p>
+      <hi rend="bold"> Rendőrök lepték el az utóbbi hetekben Budapest legrosszabb hírű
+       nyomortelepét, a Hős utcát, hogy felszámolják a környéken tapasztalható drogbűnözést. Ezrével
+       kezdték igazoltatni a helyieket, van, aki azóta már a köntösében is személyi igazolványt
+       hord. Hiába azonban a sok rendőr, a folyamatos igazoltatás egyáltalán nem számít hatékony
+       fegyvernek a bűn ellen, pedig Magyarország az élen jár ebben. Milyen eredménye lehet a Hős
+       utcai akciónak, és miért halogatja az önkormányzat évek óta a telep felszámolását? </hi>
+     </p>
+    </body>
+   </floatingText>
+   <p> Negyedik hete zajlik rendőrakció Budapest egyik leglepukkantabb gettójában, a Hős utcai
+    bérházakban és a környéken. A rendőrök augusztus végén ellepték az utcát, járőröztek a közeli
+    villamosmegállóban, rendőrautók parkoltak szinte végig a bérházak mellett. A fokozott rendőri
+    ellenőrzés oka a BRFK szerint a környéken elharapózó droghelyzet: a közeli 1-es villamosról
+    több, zavartan viselkedő embert szállítottak kórházba, egy holttestet is találtak a közelben,
+    egy kutyát pedig lerúgtak a villamosról a gazdája mellől. </p>
+   <p> A rendőrök ötvenesével szálltak ki a környékre, a helyszíni igazoltatásokat pedig olyan
+    komolyan vették, hogy fényes nappal hajtottak végre gumikesztyűs testüregmotozást az utcán. A
+    BRFK közleménye szerint az első 72 órában több mint 1800 embert igazoltattak. A rendőri jelenlét
+    azóta láthatóan csökkent, múlt héten például már nem álltak tízesével az egyenruhások az
+    utcában, de az akció a rendőrség szerint továbbra is tart. Ez annyiban látható volt, hogy a
+    villamosmegállóban még mindig rendőrök strázsáltak, a bérházak mellett pedig ötpercenként
+    elhúzott egy rendőrautó, többször meg is álltak. </p>
+   <p> De mire elég a fokozott rendőri jelenlét egy olyan helyen, ahol már évek óta a legnagyobb
+    nyomorban élnek az emberek? </p>
+   <p rend="head"> Még köntösben is maguknál tartják a személyit </p>
+   <quote>
+    <p> “Lehet itt 150 rendőr nap, mint nap, de rend csak akkor lesz, ha ezt a két házat eltüntetik
+     a Föld színéről.” </p>
+   </quote>
+   <p> Egy helyi nő mondta ezt az Abcúg tudósítóinak a Hős utcai bérházak A épülete mellett, séta
+    közben. Otthoni köntösben volt, az egyik kezében a kutyáját tartotta, a másikban pedig a
+    személyi igazolványát mutatta. Azt mondta, mostanság mindig magánál hordja, a rendőrök ugyanis
+    minden egyes nap igazoltatják. </p>
+   <p> A környéken a sétáló helyiek mind azt mondták, örülnek neki, hogy a rendőrség jobban
+    odafigyel rá, mi történik az utcában, ugyanis a helyzet tényleg tarthatatlan volt már. Volt,
+    akinek a füléből próbálták meg kitépni a fülbevalót, más arra panaszkodott, nap mint nap lát
+    kábítószertől elbódult embereket. Azt is hozzátették azonban, hogy ez a probléma egyáltalán nem
+    most kezdődött (a Hős utcáról <ref
+     target="https://abcug.hu/legszivesebben-buldozert-kuldenenek-a-sajat-lakasukra/"> ebben </ref>
+    és <ref
+     target="https://abcug.hu/csendben-varjak-hogy-kiuruljon-a-hos-utcai-dzsumbujinnen-keptelenseg-elkoltozni/"
+     > ebben </ref> a cikkünkben olvashat bővebben), és nem is számítanak rá, hogy a rendőri akció
+    meg fogja oldani. </p>
+   <figure facs="https://farm5.staticflickr.com/4340/36910391662_044f2ce642_b.jpg"
+    rend="media_content">
+    <p> Fotó: Hajdú D. András </p>
+   </figure>
+   <p> “Döbbenetes felderítési munka lehetett szükséges ahhoz, hogy a rendőrség rájöjjön, az elmúlt
+    egy évtizedben nyomor szülte drogprobléma van a hátuk mögött” – mondta Dávid Ferenc, a
+    szenvedélybetegségek kezelésével foglalkozó Kék Pont Alapítvány szakértője. Dávid ezzel arra
+    utalt, hogy a Hős utcai telep környéken már régóta látható jelenség a droghasználat, ezt pedig a
+    rendőrségnek is tudnia kellett, a Készenléti Rendőrség és a Terrorelhárítási Központ telephelyei
+    ugyanis a telep szomszédságában működnek. </p>
+   <p>
+    <hi> Dávid szerint az ország szegénytelepein már évek óta robbanásszerűen terjed a
+     droghasználat. Ennek az oka a dizájnerdrogok megjelenése, a drogprevenciós kormányzati
+     támogatások csökkenése, elsősorban azonban az ezeken a területeken tapasztalható nyomor. Dávid
+     szerint éppen ezért a rendőri intézkedések, bár fontosak – a helyzetet ugyanis kezelni kell, a
+     környéken élő emberek biztonságát pedig garantálni -, a problémákat nem fogják megoldani. </hi>
+   </p>
+   <p> Szerinte eredményt csak különböző intézmények összefogásával lehet elérni. Az önkormányzatnak
+    legyen lakáspolitikája, gondoskodni kell arról, hogy ezek az emberek eljussanak iskolába, hogy
+    megerősítsék a közösségüket, és munkához jussanak. “Önkormányzati, rendészeti, egészségügyi és
+    civil szerveztek együttműködése nélkül ezt nem lehet megoldani, főleg nem pikk pakk, ez
+    évtizedes munka” – mondta. </p>
+   <floatingText type="frame">
+    <body>
+     <p>
+      <hi rend="bold"> Hogyan oldották meg máshol? </hi>
+     </p>
+     <p> Dávid Ferenc szerint külföldön előfordul, hogy az állam fizet a szegényeknek azért, hogy
+      iskolába járjanak, az illetékes szervezetek pedig sok esetben nem is a droghasználat
+      felszámolásával, hanem közösségépítéssel kezdik a terepmunkát, majd abból kiindulva próbálják
+      meggyőzni az érintetteket, hogy képezzék tovább magukat, és vállaljanak munkát. Ha mindez
+      megvan, akkor pedig már meg tudják őket győzni arról is, hogy mindehhez fel kell hagyniuk a
+      káros szenvedélyükkel. </p>
+     <p> Dávid Magyarországról csupán az egykori ferencvárosi szegénytelep, a Dzsumbuj példáját
+      emlegette fel. A Dzsumbuj jellegében nagyban hasonlított a Hős utcai telepre, a ferencvárosi
+      önkormányzat pár éve fejezte be a kiürítését és a lebontását. Az egykori lakók problémái
+      ugyanakkor csak részben oldódtak meg, van ugyanis, aki jobb környékre költözhetett, másoknak
+      viszont egy hasonlóan leromlott IX. kerületi városrészében találtak lakóhelyet. Minderről <ref
+       target="https://abcug.hu/ide-legalabb-mento-meg-rendor-kijon/"> ebben </ref> a cikkünkben
+      olvashatnak bővebben. </p>
+    </body>
+   </floatingText>
+   <p rend="head"> Senki sem akarja kifizetni a nyomortelep felszámolását </p>
+   <p> Megkérdeztük a BRFK-t és a kőbányai önkormányzatot is arról, milyen közép- és hosszútávú
+    terveik vannak a Hős utcában lévő problémák megoldására. A rendőrség a kérdéseinkre először
+    korábbi közleményeik elérhetőségét küldte el. Ezekben dicsekedtek el többek között azzal, hogy a
+    környéken lekapcsoltak egy drogdílert, tíz lakásnál áramlopást állapítottak meg, több száz
+    embert pedig igazoltattak. Arra a kérdésre, hogy hány ember ellen intézkedtek, nem válaszoltak,
+    de egy korábbi közleményük szerint augusztus 29-ig 81 személyt állítottak elő. </p>
+   <figure facs="https://farm5.staticflickr.com/4376/37080879175_cd7892e04c_b.jpg"
+    rend="media_content">
+    <p> Fotó: Hajdú D. András </p>
+   </figure>
+   <p> Azt azonban közölték, hogy a rendőrségnek a bűncselekmények felderítése és a közbiztonság
+    védelme a feladata, így azokra a “szociológiai” jellegű kérdéseinkre, hogyan tudnák a
+    nyomornegyed problémáit közép- és hosszútávon felszámolni, nem feladatuk válaszolni. </p>
+   <p> A Hős utca és környéke területileg a X. kerülethez tartozik, így megkérdeztük a kőbányai
+    önkormányzatot is, mik a terveik a környékkel. Cikkünk megjelenésiéig nem válaszoltak a nekik
+    küldött kérdésekre, a kerületi lap szeptemberi száma azonban részletesen is foglalkozott a Hős
+    utcai helyzettel, és megszólaltatták Kovács Róbert polgármestert is. </p>
+   <p> Ebben az interjúban a polgármester arról beszélt, hogy ők már hét éve leszanálták volna
+    mindkét házat, sőt, ahol tudták már el is kezdték kiüríteni a lakásokat, de a két háztömbben
+    lévő háromszáz lakás fele magántulajdonban van, sok esetben pedig hiába van önkormányzati
+    tulajdonban a lakás, a lakók határozatlan idejű szerződéssel rendelkeznek (így pedig sokkal
+    nehezebb őket kilakoltatni). </p>
+   <p> “Az ingatlantulajdonosok kivásárlása, a közműtartozások rendezése, a házak bontása és az
+    egyéb költségek számításaink szerint meghaladnák a 2,2 milliárd forintot” – mondta a
+    polgármester. </p>
+   <p>
+    <hi> Kovács úgy fogalmaz, hogy ennyi pénzt egyszerűen nem akar a kerület kifizetni, főleg, hogy
+     szerinte a probléma csak a kerület kisebb részét érinti. Addig pedig, amíg ez a pénz nem áll
+     rendelkezésre, elsősorban a rendőri jelenlétére számítanak. </hi>
+   </p>
+   <p rend="head"> Folyamatos vészhelyzet van az országban </p>
+   <p> A folyamatos rendőri jelenléttel, és a nagy számú igazoltatásal azonban több probléma is van.
+    Egyrészt az, hogy az ezt szabályozó jogszabály nem elég pontos, másrészt pedig az, hogy a
+    tapasztalatok szerint egyáltalán nem hatékony. Erről Vig Dávid kriminológus, az ELTE ÁJK
+    oktatója, a Magyar Helsinki Bizottság rendészeti programvezetője beszélt az Abcúgnak. </p>
+   <figure facs="https://farm5.staticflickr.com/4391/36910412912_07150005ae_b.jpg"
+    rend="media_content">
+    <p> Fotó: Hajdú D. András </p>
+   </figure>
+   <p> Vig Dávid szerint a rendőrök alapesetben csak meghatározott célból igazoltathatnak valakit,
+    ilyen például a bűnmegelőzési vagy felderítési cél, vagy a közrend védelme. A rendőrfőkapitány
+    ugyanakkor a jogszabály szerint fokozott ellenőrzést rendelhet el egy meghatározott nyilvános
+    helyen, ahol a rendőr az oda belépőket vagy az ott tartózkodókat igazoltathatja. Vig szerint ez
+    a szabály egy rendezvény biztosítására vagy egy bankrabló elfogására legitim eszköz lehet. Az
+    országos rendőrfőkapitány azonban rendszeresen elrendel fokozott ellenőrzést Magyarország teljes
+    közigazgatási területére, ami a gyakorlatban azt jelenti, hogy a magyar rendőrök az országban
+    bárkit, bárhol igazoltathatnak. Az egész országra érvényes fokozott ellenőrzést idén februrár
+    1-től adták ki, azóta pedig egyszer már meg is hosszabbították szeptember végiéig. </p>
+   <quote>
+    <p> “Nincs olyan, hogy általános igazoltatás. Törvényi garanciák vannak arra, milyen okból
+     igazoltathat valakit egy rendőr, de ezt ez a folyamatos érvényű fokozott ellenőrzés
+     megszünteti. Pedig kellenek ezek a korlátok, hogy az államnak ne legyen egy általános, mindenre
+     kiterjedő felhatalmazása arra, hogy bárkit bármiért megállíthasson” – mondta Vig. </p>
+   </quote>
+   <p> A Hős utcában például a rendőrség külön megemlítette, hogy 1800 olyan polgárt igazoltattak,
+    akinek nincs az utcában bejelentett lakcíme. A rendőrségi feltevés szerint ugyanis a környékre
+    járnak drogot vásárolni a fogyasztók. Vig szerint azonban önmagában az, hogy valakinek nincs a
+    környéken bejelentett lakcíme, még nem jelenti azt, hogy valaki bűnelkövető, hiszen
+    Magyarországon bárki elmehet bárhová. </p>
+   <p rend="head"> Rengeteg az igazoltatás Magyarországon </p>
+   <p> Az igazoltatási statisztikákból az is látszik, hogy hiába vezethet ez a fajta rendőri
+    jelenlét letartóztatásokhoz, egyáltalán nem tűnik hatékonynak. A több mint 1800 igazoltatásból
+    mindössze negyven embert állítottak elő, azaz az igazoltatások mindössze 2,2 százaléka vezetett
+    egy esetleges bűnöző elfogásához. </p>
+   <p>
+    <hi> Vig Dávid szerint Magyarország az élen jár a rendőri igazoltatások számában. 2016-ban több
+     mint egymillió igazoltatólapot töltöttek ki a magyar rendőrök, és ez egy csökkenő tendencia
+     eredménye: öt évvel ezelőtt ez a szám majdnem elérte a kétmilliót. Összehasonlításképpen, a 65
+     milliós lakosságú Egyesült Királyságban 2014-ben mindössze ötszázezer igazoltatást hajtottak
+     végre a rendőrök, és mindezek 14 százaléka vezetett letartóztatáshoz. </hi>
+   </p>
+   <p> “Az Egyesült Királyságban két okból csökkentek ezek a számok: alapvető jogokat sért, ha a
+    rendőrség folyamatosan kérdőre vonja az állampolgárokat és nem is hatékony. Magyarországon ebben
+    az egymillió igazoltatásban sok rendőr, sok munkaórája van benne, mégis kevésbé vezet
+    eredményre” – mondta Vig Dávid. Helyette sokkal hatékonyabb, ha a rendőrök célirányosan csak azt
+    igazoltatják, akinél ezt feltétlenül szükségesnek ítélik, “és nem mindenkit, válogatás nélkül”. </p>
+   <figure facs="https://farm5.staticflickr.com/4399/36684405190_741d362d91_b.jpg"
+    rend="media_content">
+    <p> Fotó: Hajdú D. András </p>
+   </figure>
+   <p> Vig szerint a magyar rendőrök sokszor nagyobb számban igazoltatnak például romákat vagy
+    hajléktalannak kinéző embereket, feltételezve, hogy ők gyakrabban követnek el bűncselekményeket,
+    holott a statisztikai adatok ezt nem támasztják alá. “Ettől látványosabb lesz a rendőrségi
+    kontroll, de valójában nem vezet eredményre, sőt, a rosszul célzott igazoltatás a hatékonyságot
+    is csökkenti, mert olyanok felé irányítja a rendőrség figyelmét, akikre nem lenne indokolt. ” –
+    mondta. Minderről bővebben <ref
+     target="https://abcug.hu/uton-utfelen-zaklatjak-a-rendorok-a-hajlektalanokat/"> itt olvashat
+    </ref> . </p>
+   <p> A másik rossz tendencia Vig szerint az, hogy a rendőrségi teljesítményértékeléseket sokszor
+    az alapján végzik, hogy a rendőrök számszerűen hány intézkedést hajtanak végre. Ez ugyancsak a
+    felesleges igazoltatások számának növekedését segíti elő. </p>
+   <quote>
+    <p> “Társadalmi problémákat nem rendészeti eszközökkel kell megoldani, a politikának pedig nem a
+     rendőrségtől kell elvárnia azt, hogy ezeket a problémákat megoldja. Abban a körzetben ugyan
+     átmenetileg csökkenhet  a közterületen látható bűnelkövetés, de amint a rendőrök elmennek,
+     vissza fog térni vagy más területen fog megvalósulni”  – mondta Vig Dávid. </p>
+   </quote>
+   <p> Az Abcúg által megkérdezett Hős utcaiak hasonlóan vélekedtek, egy nő azt mondta, hiába a sok
+    rendőr, a minap újfent látott a gangon egy kábítószertől kábult férfit. Az elmúlt pár hét
+    intézkedései közül még a tömbházak udvarán végrehajtott takarításnak sem lett tartósabb
+    eredménye: az önkormányzat munkagépei 600 köbméter szemetet szállítottak el, amely április óta
+    halmozódott az udvaron. Még a földet is elszállították markolóval, negyven centi mélységig,
+    annyira szennyező volt. Hiába azonban a nagy igyekezet, a házak közti udvar azóta elkezdett újra
+    megtelni szeméttel. </p>
+   <figure facs="https://farm5.staticflickr.com/4353/36245619894_f5a46f3aac_b.jpg"
+    rend="media_content">
+    <p> Fotó: Hajdú D. András </p>
+   </figure>
+  </body>
+ </text>
+</TEI>

@@ -1,0 +1,10 @@
+metadata: list(include('element'))
+year_month: include('year_month_info', required=False)
+---
+year_month_info:
+  attribute: str()
+  format: str()
+element:
+  title: str()
+  attribute: str()
+  annotate: bool(required=False, none=False)

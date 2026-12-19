@@ -1,0 +1,9 @@
+excluded_tags: list(include('tag'))
+---
+tag:
+  name: str(required=True)
+  attrs: list(include('attributes'), required=False)
+
+attributes:
+  attr_name: str()
+  attr_value: str()
